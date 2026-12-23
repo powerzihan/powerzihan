@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Julyan 👋
 
-<!--
-**powerzihan/powerzihan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/julyanqu/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Powerzihan@gmail.com)
+[![Brown University](https://img.shields.io/badge/Brown_University-4E3629?style=for-the-badge)](https://www.brown.edu)
 
-Here are some ideas to get you started:
+Welcome to my profile! I'm Julyan (Zihan) Qu, a master's student in Electrical and Computer Engineering at Brown University, with a background in computer science. I'm getting into reinforcement learning research, and I'm always happy to talk about it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm into 🧠
+
+<p align="center"><img width="100%" alt="Word cloud: reinforcement learning, agents, self-play, PyTorch, LLM post-training, memory, planning, game theory" src="./wordcloud.png" /></p>
+
+## Right now 🌱
+
+- 📖 Working through Sutton & Barto's *Reinforcement Learning: An Introduction*
+- 🔭 Looking for research on memory and partial observability in RL
+
+## Tools 🛠️
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
