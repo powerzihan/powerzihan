@@ -1,4 +1,4 @@
-<p align="center"><a href="https://www.linkedin.com/in/julyanqu/"><img src="https://readme-typing-svg.demolab.com?font=Caveat+Brush&size=46&duration=3000&pause=1500&color=FF4F79&center=true&vCenter=true&width=600&height=90&lines=Hello!+I'm+Julyan;I+do+reinforcement+learning+:)" alt="Hello! I'm Julyan" /></a></p>
+<p align="center"><img width="100%" src="./space.webp" alt="Animated solar system with a rotating Earth, Saturn, Jupiter and a nebula" /></p>
 
 <br />
 
