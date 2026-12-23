@@ -1,6 +1,6 @@
 <p align="center"><img width="100%" src="./space.webp" alt="Animated solar system with a rotating Earth, Saturn, Jupiter and a nebula" /></p>
 
-<p align="center"><img width="90%" src="./title.svg" alt="Hi, I'm Julyan. I do reinforcement learning. I love space." /></p>
+<p align="center"><img width="90%" src="./title.svg" alt="Hi, I'm Julyan" /></p>
 
 <p align="center"><b>Julyan (Zihan) Qu</b> · ECE master's student at <a href="https://www.brown.edu">Brown University</a> 🐻</p>
 
@@ -25,7 +25,7 @@
 
 **What I'm into**
 
-<p align="center"><img width="100%" src="./wordcloud.png" alt="Word cloud of my interests" /></p>
+<p align="center"><img width="100%" src="./interests.svg" alt="Reinforcement learning as the North Star, with the Big Dipper: LLM post-training, agents, multi-agent, game theory, optimization, partial observability, memory, PyTorch" /></p>
 
 | <a href="https://github.com/powerzihan"><img align="center" src="https://github-readme-stats.vercel.app/api?username=powerzihan&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Julyan's GitHub stats" /></a> | <a href="https://github.com/powerzihan"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=powerzihan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" /></a> |
 | ------------- | ------------- |
